@@ -2,21 +2,26 @@
 
 .topbar {
   // height: 33px;
-  padding: 8px 30%;
+  padding: 8px;
   width: 100%;
   background-color: #f9f9f9;
 
   &-menu {
-    width: 50%;
+    width: 60%;
     margin: 0 auto;
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
 
     & a {
       text-decoration: none;
-      color: $primary;
-      font-weight: bold;
-      // font-size: 14px;
+      color: #212121;
+      font-weight: 600;
+      font-size: 13px;
+    }
+
+    & a span {
+      margin-right: 12px;
     }
 
     & a span img {
